@@ -1,0 +1,1 @@
+Welcome to the Psycho 2 Wiki!
